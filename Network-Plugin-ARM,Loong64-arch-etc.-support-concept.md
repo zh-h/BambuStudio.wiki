@@ -1,3 +1,6 @@
+## Issue
+https://github.com/bambulab/BambuStudio/issues/4658
+## Solution concept flow
 ```
                                                            ┌───────────────────────────────────────────┐
                                                            │                                           │
